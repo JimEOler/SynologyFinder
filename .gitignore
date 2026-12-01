@@ -1,0 +1,13 @@
+# WebView2 local cache if ever created locally
+*.WebView2/
+
+# Go test/build artifacts (keep SynologyFinder.exe tracked as requested)
+*.test
+*.out
+coverage.txt
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
