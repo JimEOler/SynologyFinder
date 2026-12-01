@@ -19,6 +19,10 @@ All discovery methods run concurrently and merge into a single deduplicated grid
 - Live search/filter and `F5` / `Ctrl+R` quick rescan.
 - Optional terminal modes: `-cli` (aligned text grid) and `-json`.
 
+## Download
+
+Download the standalone `SynologyFinder.exe` from the [GitHub Releases](https://github.com/JimEOler/SynologyFinder/releases) page and double-click to run on Windows 11.
+
 ## Build & Run
 
 ```powershell

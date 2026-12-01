@@ -1,7 +1,14 @@
+# Compiled binaries (distributed via GitHub Releases)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
 # WebView2 local cache if ever created locally
 *.WebView2/
 
-# Go test/build artifacts (keep SynologyFinder.exe tracked as requested)
+# Go test/build artifacts
 *.test
 *.out
 coverage.txt
